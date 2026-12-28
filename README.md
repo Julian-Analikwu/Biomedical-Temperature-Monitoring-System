@@ -90,3 +90,11 @@ This project is an engineering prototype for educational and technical developme
 ## 6. Future Documentation
 
 Detailed technical documentation, circuit diagrams, firmware, experimental measurements and testing results will be added to this repository as development progresses.
+
+## 7. Project Gallery
+
+### Circuit Schematic
+
+## 8. Author
+
+Julian Analikwu C
